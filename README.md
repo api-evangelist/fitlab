@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-FitLab is a sport‑lifestyle company that operates a portfolio of boutique fitness studios, equipment brands and performance training services. It owns Assault Fitness, Mile High Run Club, Racked, Ragnar, RPM Training, XPT, and Y7 Studio, offering gyms, apparel, and digital platforms that blend performance, culture and style. The company leverages AI and digital tools to enhance training experiences and supports a global community of fitness enthusiasts.
+FitLab pioneers sport lifestyle, defining what it means to live at the intersection of performance, culture, and style. Leveraging diverse expertise and proprietary technology, FitLab supports and enhances world‑renowned brands, shaping how the world experiences sport. It operates boutique fitness studios, organizes competitions, and offers AI‑driven testing, tracking, and transformation platforms, positioning itself as a leading hybrid‑fitness innovator.
 
-**Areas:** fitness equipment · fitness studios · AI fitness platforms · performance training
+**Areas:** Fitness · Lifestyle · Technology · Brands · Hybrid
 
 ## FitLab on APIs.io
 
 Everything profiled for FitLab is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fitlab/](https://apis.io/providers/fitlab/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [FitLab API](https://apis.io/apis/fitlab/fitlab-api/) — FitLab API (no public documentation found)
 
 ### Published properties
 
@@ -90,7 +86,7 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://fitlab.com)
+- [Website](https://fitlab.com/)
 
 ## API Evangelist rating
 
